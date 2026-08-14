@@ -8,10 +8,13 @@
 #         j += 1
 #     print("")
 #     i +=    
-
+ 
 
 
 data = [2, 'navin', 3.5, 'python', 4, 5.6, 'java']
 
-for key, value in enumerate(data):
-    print(key, value)
+for i in range(len(data)):
+
+    
+    print(i, data[i])
+    print
